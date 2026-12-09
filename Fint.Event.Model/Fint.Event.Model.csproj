@@ -11,7 +11,7 @@
     <SynchReleaseVersion>true</SynchReleaseVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Nuget.CommandLine" Version="5.11.7" />
+    <PackageReference Include="Nuget.CommandLine" Version="8.0.1" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 </Project>
